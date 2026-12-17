@@ -1,0 +1,234 @@
+.about-page {
+  color: var(--color-ink);
+}
+
+.about-hero {
+  display: grid;
+  min-height: 450px;
+  grid-template-columns: 1fr 0.8fr;
+  align-items: center;
+  gap: 48px;
+  padding: 66px max(32px, calc((100% - 1120px) / 2));
+  background:
+    radial-gradient(ellipse at 75% 48%, rgba(201, 233, 226, 0.74), transparent 34%),
+    #f4faf8;
+}
+
+.about-hero-content {
+  max-width: 610px;
+}
+
+.about-hero-content h1 {
+  margin: 18px 0 16px;
+  color: #173a40;
+  font-size: clamp(40px, 5vw, 58px);
+  font-weight: 700;
+  letter-spacing: -2.5px;
+  line-height: 1.08;
+}
+
+.about-hero-content p {
+  max-width: 520px;
+  margin: 0;
+  color: #657b7d;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.about-primary-action {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  gap: 12px;
+  margin-top: 26px;
+  padding: 0 20px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--color-teal);
+  color: #fff;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.about-primary-action:hover {
+  background: var(--color-teal-dark);
+}
+
+.about-hero-art {
+  position: relative;
+  display: grid;
+  min-height: 300px;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid rgba(208, 229, 224, 0.8);
+  border-radius: 48% 52% 47% 53% / 52% 45% 55% 48%;
+  background: linear-gradient(145deg, #e0f2ed, #f8fcfb);
+}
+
+.about-art-cross {
+  display: grid;
+  width: 130px;
+  height: 130px;
+  place-items: center;
+  border-radius: 40px;
+  background: var(--color-teal);
+  box-shadow: 0 20px 50px rgba(19, 127, 120, 0.2);
+  color: #fff;
+  font-size: 112px;
+  font-weight: 300;
+  line-height: 1;
+}
+
+.about-art-circle {
+  position: absolute;
+  border: 1px solid rgba(19, 127, 120, 0.2);
+  border-radius: 50%;
+}
+
+.about-circle-one {
+  width: 250px;
+  height: 250px;
+}
+
+.about-circle-two {
+  width: 320px;
+  height: 320px;
+}
+
+.about-art-caption {
+  position: absolute;
+  right: 12%;
+  bottom: 12%;
+  padding: 11px 16px;
+  border: 1px solid #e1efeb;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: 0 10px 24px rgba(29, 66, 65, 0.08);
+  color: #35565a;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.about-story {
+  display: grid;
+  width: min(1050px, calc(100% - 64px));
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 70px;
+  margin: 0 auto;
+  padding: 86px 0;
+}
+
+.about-story-heading h2 {
+  margin: 16px 0 0;
+  color: #173a40;
+  font-size: 35px;
+  letter-spacing: -1.5px;
+}
+
+.about-story-copy p {
+  margin: 0 0 16px;
+  color: #657b7d;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.about-values {
+  padding: 76px 32px 88px;
+  background: #f4f9f7;
+}
+
+.about-values .section-heading {
+  max-width: 680px;
+  margin: 0 auto 36px;
+  text-align: center;
+}
+
+.about-values .section-heading h2 {
+  margin: 14px 0 12px;
+  color: #173a40;
+  font-size: clamp(30px, 4vw, 43px);
+  font-weight: 700;
+  letter-spacing: -1.7px;
+}
+
+.about-values .section-heading h2 span {
+  color: var(--color-teal);
+}
+
+.about-values .section-heading p {
+  margin: 0;
+  color: #718584;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.about-values-grid {
+  display: grid;
+  width: min(1050px, 100%);
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin: 0 auto;
+}
+
+.about-value-card {
+  padding: 25px;
+  border: 1px solid #e3eeeb;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.about-value-number {
+  color: #74a8a0;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 1.5px;
+}
+
+.about-value-card h3 {
+  margin: 17px 0 8px;
+  color: #23464a;
+  font-size: 17px;
+}
+
+.about-value-card p {
+  margin: 0;
+  color: #718584;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+  .about-hero {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 56px 22px 40px;
+  }
+
+  .about-hero-content h1 {
+    font-size: 45px;
+  }
+
+  .about-hero-art {
+    min-height: 260px;
+  }
+
+  .about-story {
+    width: calc(100% - 44px);
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 64px 0;
+  }
+
+  .about-story-heading h2 {
+    font-size: 30px;
+  }
+
+  .about-values {
+    padding: 62px 22px;
+  }
+
+  .about-values-grid {
+    grid-template-columns: 1fr;
+  }
+}
