@@ -6,11 +6,12 @@
 
 A full-stack hospital management system for patients and doctors, built with **Django REST Framework** and **React**.
 
-<br />
-
-`Django 6` &nbsp;·&nbsp; `React 19` &nbsp;·&nbsp; `Vite 7` &nbsp;·&nbsp; `SQLite`
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Django-6-092E20?style=for-the-badge&logo=django&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Vite-7-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+</p>
 
 ---
 
